@@ -1,7 +1,7 @@
 # github-commits.py: commits for a GitHub user or repo.
 #
 # Target comes from state.json "gh_target": a username, owner/repo, or a
-# GitHub URL. It falls back to "repo", then CFBR/xpi.
+# GitHub URL. It falls back to "repo", then CFBR/xPi.
 #
 # gh_period is today, week, month, or total. It defaults to today so the
 # number resets at local midnight. The number refreshes every minute

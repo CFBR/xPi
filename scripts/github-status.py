@@ -1,7 +1,7 @@
 # github-status.py — open PRs, review requests and the latest CI result.
 #
 # State:
-#   gh_repo     owner/repo, default CFBR/xpi
+#   gh_repo     owner/repo, default CFBR/xPi
 #   gh_branch   branch for the latest CI run, default main
 #   gh_refresh  seconds between API reads, minimum 60
 #   gh_seconds  seconds per page on the Micro Dot, default 3

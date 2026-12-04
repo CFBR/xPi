@@ -27,8 +27,8 @@ It runs with the Pimoroni LED matrix boards:
 On the Pi:
 
 ```sh
-git clone https://github.com/CFBR/xpi
-cd xpi
+git clone https://github.com/CFBR/xPi
+cd xPi
 sudo ./install.sh
 ```
 

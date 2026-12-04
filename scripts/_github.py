@@ -8,7 +8,7 @@ import re
 import urllib.parse
 import urllib.request
 
-DEFAULT_TARGET = "CFBR/xpi"
+DEFAULT_TARGET = "CFBR/xPi"
 
 
 def clean_target(raw):
